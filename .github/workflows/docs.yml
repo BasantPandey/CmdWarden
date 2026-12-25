@@ -38,7 +38,7 @@ jobs:
       # #97: the hashes in requirements-docs.txt pin each package. Make it with: uv pip compile requirements-docs.in --generate-hashes --python-version 3.12 --universal -o requirements-docs.txt
       - run: 'pip install --require-hashes --only-binary :all: -r requirements-docs.txt'
       - run: mkdocs build --strict
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site
 
