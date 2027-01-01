@@ -80,7 +80,7 @@
     <None Include="..\..\scripts\Uninstall-CmdWarden.ps1" Link="uninstall\Uninstall-CmdWarden.ps1" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Spectre.Console" Version="0.57.2" />
+    <PackageReference Include="Spectre.Console" Version="0.58.0" />
   </ItemGroup>
   <!-- CwSkipBundle=true (#64): scripts/Build-Portable.ps1 publishes each app into its own folder instead. -->
   <!-- Build agent for bundling without ProjectReference (avoids orphan apphosts in CLI output). -->
